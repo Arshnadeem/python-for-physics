@@ -1,0 +1,3 @@
+Hello! Arsh here.
+Welcome to Python file I/O demo.
+This is the third line.

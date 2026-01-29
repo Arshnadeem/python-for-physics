@@ -1,0 +1,27 @@
+# ---- Python cache ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- Virtual environment ----
+venv/
+.env/
+.venv/
+
+# ---- OS files (macOS) ----
+.DS_Store
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+
+# ---- Logs ----
+*.log
+
+# ---- Jupyter Notebook ----
+.ipynb_checkpoints/
+
+# ---- Environment variables / secrets ----
+.env.local
+.env.dev
+.env.prod
